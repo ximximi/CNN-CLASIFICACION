@@ -1,6 +1,6 @@
 # Clasificación automatizada de entornos inmobiliarios con CNN
 
-**Evaluación Final Transversal — Técnicas Avanzadas de Machine Learning **  
+**Evaluación Final Transversal — Técnicas Avanzadas de Machine Learning**  
 **Institución:** Duoc UC | **Docente:** Jazna Meza | **Sección:** 001D  
 **Autores:** Felipe Rubio, Ximena Soliz, Yassmin Bazán  
 
