@@ -40,12 +40,10 @@ Evaluación realizada sobre las **`3,000` imágenes aisladas de prueba (`test_ds
 
 ```text
 ├── README.md                                                              # Portada ejecutiva e inicio rápido
-├── Documentacion.md                                                       # Documentación técnica reproducible 
-├── EFT_FelipeRubio_XimenaSoliz_YassminBazan.ipynb                         # Pipeline modular completo de 9 etapas
 ├── requirements.txt                                                       # Dependencias del proyecto
 ├── informes/
-│   ├── Informe_Ejecutivo_EFT_FelipeRubio_XimenaSoliz_YassminBazan.pdf     # Informe ejecutivo (máx. 7 páginas)
-│   └── EFT_FelipeRubio_XimenaSoliz_YassminBazan.pdf                       # Respaldo PDF del notebook ejecutado
+│   ├── Informe_Ejecutivo_EFT_FelipeRubio_XimenaSoliz_YassminBazan.pdf     # Informe ejecutivo 
+│   └── Documentacion.md                                                       # Documentación técnica reproducible 
 ├── artifacts_eft/                                                         # Métricas serializadas y visualizaciones
 │   ├── resultados_pipeline.csv
 │   ├── historiales_pipeline.json
@@ -55,6 +53,8 @@ Evaluación realizada sobre las **`3,000` imágenes aisladas de prueba (`test_ds
 │   ├── auditoria_gradcam.png
 │   ├── auditoria_sesgos_f1.png
 │   └── evidencia_predicciones_test.png
+├── notebooks/
+│   └── EFT_FelipeRubio_XimenaSoliz_YassminBazan.ipynb                     # Pipeline modular completo de 9 etapas
 └── historial_evaluaciones/                                                # Entrega previa (Evaluación 3)
 ```
 
